@@ -1,0 +1,19 @@
+{
+  "name": "week-16.1---websockets",
+  "version": "1.0.0",
+  "description": "https://www.notion.so/WebSockets-1477dfd10735802982becc925074b5f0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc -b && node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3",
+    "ws": "^8.19.0"
+  }
+}
