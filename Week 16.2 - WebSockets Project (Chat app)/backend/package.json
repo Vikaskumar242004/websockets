@@ -1,0 +1,19 @@
+{
+  "name": "week-16.2---websockets-project-(chat-app)",
+  "version": "1.0.0",
+  "description": "Publisher message publish karta hai ek Topic par",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc -b && node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.3",
+    "websocket": "^1.0.35",
+    "ws": "^8.19.0"
+  }
+}
